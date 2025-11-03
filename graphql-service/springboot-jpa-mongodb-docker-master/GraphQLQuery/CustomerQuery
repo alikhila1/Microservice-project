@@ -1,0 +1,53 @@
+query pcPortableDetails {
+  pcPortableById(id: "6409696e549eeda396e4a911") {
+    id
+    type
+    reference
+    title
+    description
+    link
+    price
+    marque
+  }
+}
+
+query pcPortableDetailsByMarque {
+  pcPortableByMarque(marque: "LENOVO") {
+    id
+    type
+    reference
+    title
+    description
+    link
+    price
+    marque
+  }
+}
+
+
+-----------------------------
+
+
+
+------------Mutation ----------------
+
+mutation AddPcPortable {
+  addPcPortable(
+    type: "Laptop",
+    reference: "ABC123",
+    title: "Lenovo ThinkPad",
+    description: "A powerful business laptop",
+    link: "https://example.com/product/abc123",
+    price: "999.99",
+    marque: "Lenovo"
+  ) {
+    id
+    type
+    reference
+    title
+    description
+    link
+    price
+    marque
+  }
+}

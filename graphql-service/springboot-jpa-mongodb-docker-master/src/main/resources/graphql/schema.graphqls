@@ -1,0 +1,29 @@
+type Query {
+    pcPortableById(id: ID): PcPortable
+    pcPortableByType(type: String): [PcPortable]
+    pcPortableByMarque(marque: String): [PcPortable]
+}
+
+type PcPortable {
+    id: ID
+    type: String
+    reference: String
+    title: String
+    description: String
+    link: String
+    price: String
+    marque: String
+}
+
+
+type Mutation {
+    addPcPortable(
+        type: String,
+        reference: String,
+        title: String,
+        description: String,
+        link: String,
+        price: String,
+        marque: String
+    ): PcPortable
+}

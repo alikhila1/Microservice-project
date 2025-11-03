@@ -1,0 +1,5 @@
+org\sid\ing\soaptp\App.class
+ws\MongoDBClient.class
+ws\PCPortableService.class
+ws\PCPortable.class
+ws\ServerJaxWS.class
